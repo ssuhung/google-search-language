@@ -1,6 +1,6 @@
 {
   "name": "google-search-language",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Chrome extension to add custom language filters to Google Search",
   "scripts": {
